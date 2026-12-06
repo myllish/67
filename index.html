@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星落 SMP | XinLuo SMP</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="star-bg" id="starBg"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="glass-header">
+    <nav class="nav">
+      <div class="logo">星落 SMP</div>
+      <div class="nav-menu" id="navMenu">
+        <a href="#info">服务器信息</a>
+        <a href="#guide">新手指引</a>
+        <a href="#rule">玩家公约</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="menu-btn" id="menuBtn">☰</div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero glass-card tilt-card">
+      <h1 class="flow-title">星落 SMP</h1>
+      <p>紫粉深空 · 毛玻璃质感 · 丝滑原版生存服务器</p>
+      <div class="music-control">
+        <button id="musicBtn">🎵 背景音乐</button>
+        <audio id="bgMusic" loop preload="none" src="./assets/3strikes.mp3">
+      </div>
+    </section>
+
+    <section id="info" class="glass-card tilt-card">
+      <h2>服务器信息</h2>
+      <div class="server-row">
+        <div class="server-item">
+          <span>Java 版地址：xinluo.vemc.cc</span>
+          <button class="copy-btn" data-text="xinluo.vemc.cc">复制</button>
+        </div>
+        <div class="server-item">
+          <span>基岩版地址：xtdmc.top:29201</span>
+          <button class="copy-btn" data-text="xtdmc.top:29201">复制</button>
+        </div>
+      </div>
+      <div class="status-box">
+        <p id="statusText">正在检测服务器状态...</p>
+      </div>
+    </section>
+
+    <section id="guide" class="glass-card tilt-card">
+      <h2>新手指引</h2>
+      <ul>
+        <li>支持正版 / 离线登录，注册后方可游玩</li>
+        <li>Java 支持 1.8 ~ 最新版，基岩版多版本兼容</li>
+        <li>禁止矿透、飞行外挂、32K 非法物品</li>
+        <li>加入 QQ 群开启群服互通</li>
+      </ul>
+    </section>
+
+    <section id="rule" class="glass-card tilt-card">
+      <h2>玩家公约</h2>
+      <ul>
+        <li>尊重其他玩家，禁止恶意破坏、偷取</li>
+        <li>不使用破坏平衡的辅助、材质包</li>
+        <li>遇到违规可以在群内举报，管理员核验封禁</li>
+        <li>共同维护舒适的生存社区</li>
+      </ul>
+    </section>
+
+    <section id="faq" class="glass-card tilt-card">
+      <h2>常见问题 FAQ</h2>
+      <div class="faq-item">
+        <div class="faq-question">为什么进不去服务器？</div>
+        <div class="faq-answer">检查网络、版本，离线服确认已经注册。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">支持联机互通吗？</div>
+        <div class="faq-answer">Java + 基岩互通，Geyser 桥接。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">存档会定期备份吗？</div>
+        <div class="faq-answer">服务器自动定时备份，降低丢档风险。</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="glass-footer">
+    <p>星落 SMP © 2026 | 紫粉毛玻璃官网</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
